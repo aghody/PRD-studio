@@ -1,0 +1,6 @@
+{
+  "name": "PRD Studio",
+  "description": "Enterprise-grade sprint-ready PRD generator and adversarial stakeholder critique platform with invariant preservation, quarantined architecture spikes, and multi-format exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
